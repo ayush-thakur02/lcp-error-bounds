@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "LCP error bounds"
+authors:
+  - family-names: Thakur
+    given-names: Ayush
+repository-code: "https://github.com/ayush-thakur02/lcp-error-bounds"
+license: MIT
+version: 0.2.0
+date-released: 2026-08-15
