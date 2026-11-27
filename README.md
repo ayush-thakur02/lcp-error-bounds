@@ -1,5 +1,8 @@
 # LCP error bounds
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-c8ff4d?style=flat-square)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-ayush--thakur02.github.io-67e8f9?style=flat-square)](https://ayush-thakur02.github.io)
+
 Reproducible reference implementation for monotone refinement of max-norm bounds for inverse \(H\)-matrices and linear complementarity problem (LCP) error constants.
 
 The package starts from an admissible upper-bound vector and applies Jacobi or Gauss--Seidel refinement. Every intermediate iterate remains a valid bound while converging to the sharp comparison-matrix bound. A corresponding nonsmooth iteration computes an LCP majorant.
